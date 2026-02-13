@@ -9,10 +9,11 @@
     body {
       margin: 0;
       padding: 0;
-      background: linear-gradient(to bottom, #ffe6f0, #fff0f6);
-      overflow: hidden; /* hides page scroll, hearts move freely */
       font-family: 'Quicksand', sans-serif;
+      overflow: hidden;
       color: #b30059;
+      background: url('https://images.unsplash.com/photo-1526470608268-f674ce90ebd4?auto=format&fit=crop&w=1350&q=80') no-repeat center center fixed;
+      background-size: cover;
       display: flex;
       justify-content: center;
       align-items: center;
@@ -20,24 +21,26 @@
     }
 
     .container {
-      background: rgba(255,240,246,0.95);
-      padding: 30px 25px;
-      border-radius: 25px;
+      background: rgba(255, 240, 246, 0.95);
+      border-radius: 30px;
       max-width: 600px;
-      max-height: 90vh; /* make it fit mobile screen */
+      max-height: 90vh;
+      overflow-y: auto;
+      padding: 30px 25px;
       text-align: center;
-      box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+      box-shadow: 0 12px 30px rgba(0,0,0,0.3);
+      backdrop-filter: blur(5px);
       position: relative;
       z-index: 2;
-      overflow-y: auto; /* makes text scrollable */
       animation: fadeIn 2s ease-in-out;
     }
 
     h1 {
       font-family: 'Pacifico', cursive;
       color: #ff1a75;
-      font-size: 2em;
+      font-size: 2.2em;
       margin-bottom: 20px;
+      text-shadow: 1px 1px 2px #fff;
     }
 
     p {
@@ -90,12 +93,31 @@
       0% { transform: translateY(0) rotate(0deg); opacity: 0.8; }
       100% { transform: translateY(-600px) rotate(360deg); opacity: 0; }
     }
+
+    /* Love-related images inside container */
+    .love-img {
+      width: 80px;
+      margin: 10px;
+      vertical-align: middle;
+    }
+
+    .love-img-container {
+      margin: 20px 0;
+    }
   </style>
 </head>
 <body>
 
   <div class="container">
     <h1>Happy Valentine’s Day, my Kanmani 🌏❤️</h1>
+
+    <!-- Love images -->
+    <div class="love-img-container">
+      <img src="https://cdn-icons-png.flaticon.com/512/833/833472.png" alt="Heart" class="love-img">
+      <img src="https://cdn-icons-png.flaticon.com/512/616/616408.png" alt="Rose" class="love-img">
+      <img src="https://cdn-icons-png.flaticon.com/512/616/616408.png" alt="Rose" class="love-img">
+      <img src="https://cdn-icons-png.flaticon.com/512/833/833472.png" alt="Heart" class="love-img">
+    </div>
 
     <p>In four months, you’re going to be my wife. Even writing this message makes my heart feel full. Out of everyone in this world, you chose me. And in four months, you’re choosing me for life. That’s something I will never take lightly.</p>
 
